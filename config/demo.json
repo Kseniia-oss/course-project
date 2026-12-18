@@ -1,0 +1,4 @@
+{
+  "leg": 2, "turn_speed_mps": 0.45, "turn_gain": 0.9, "side_m": 0.30, "ahead_m": [1.42, 1.70],
+  "step_m": 0.02, "goal_gap_m": 0.88, "wall_gap_m": 0.90
+}

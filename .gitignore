@@ -1,0 +1,14 @@
+build/
+install/
+log/
+runs/
+bench/
+__pycache__/
+*.pyc
+*.egg-info/
+.coverage
+doctor.txt
+*.tlog*
+eeprom.bin
+R12_results.zip
+tests.txt

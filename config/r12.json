@@ -1,0 +1,13 @@
+{
+  "route":"R12", "offsets":[[5.8,-1.1],[8.2,-0.1],[7.0,1.4],[5.2,0.5],[4.0,-0.4]],
+  "weight":1.5, "clearance":0.60, "speed":0.80, "tolerance":0.20,
+  "smoothing":"stable", "altitude":2.0, "gain":1.5, "period":0.05,
+  "resolution":0.10, "origin":[-11.05,-11.05], "shape":[221,221],
+  "unknown_cost":1.2, "occupied_threshold":60,
+  "stop_range":0.64, "critical":0.39, "settle":1.0, "subgoal":0.08,
+  "spawn":[8.1,1.5], "box":[5.65,1.15,0.6,0.6], "insert_after_m":0.25,
+  "timeouts":{"ready":150,"service":12,"takeoff":45,"data":1.5,"status":4,
+              "segment":145,"mission":420,"retry":10,"landing":65},
+  "topics":{"scan":"/scan","odom":"/odometry","status":"/ap/v1/status","velocity":"/ap/v1/cmd_vel"},
+  "frame":"odom", "base":"base_link", "sensor":"base_scan"
+}
